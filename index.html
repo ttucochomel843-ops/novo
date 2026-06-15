@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exército BESCOM - Vila Militar</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+
+        header {
+            background-color: #1e293b;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid #22c55e;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: #1e293b;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        h2 {
+            color: #22c55e;
+        }
+
+        /* BOTÃO INSTAGRAM */
+        .insta-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 22px;
+            background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 15px rgba(221, 42, 123, 0.4);
+        }
+
+        .insta-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(221, 42, 123, 0.7);
+        }
+
+        .insta-icon {
+            width: 22px;
+            height: 22px;
+            fill: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #1e293b;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Exército Brasileiro - BESCOM Vila Militar RJ</h1>
+</header>
+
+<div class="container">
+
+    <!-- CURIOsIDADES -->
+    <div class="card">
+        <h2>Curiosidades</h2>
+        <p>
+            O Batalhão Escola de Comunicações (BEsCom), localizado na Vila Militar (Deodoro, Rio de Janeiro),
+            é o berço da Arma de Comunicações do Exército Brasileiro.
+        </p>
+
+        <img src="image_7d0a703d.png" alt="Imagem do BESCOM">
+    </div>
+
+    <!-- HISTÓRIA -->
+    <div class="card">
+        <h2>História</h2>
+        <p>
+            Suas instalações funcionam em um aquartelamento histórico que remonta à década de 1920,
+            sendo parte importante da maior guarnição militar da América Latina.
+        </p>
+    </div>
+
+    <!-- ARQUITETURA -->
+    <div class="card">
+        <h2>Arquitetura</h2>
+        <p>
+            O complexo está localizado na Av. Duque de Caxias e preserva edificações históricas
+            que fazem parte da estrutura original da Vila Militar.
+        </p>
+    </div>
+
+    <!-- INSTAGRAM -->
+    <div class="card">
+        <h2>Redes sociais</h2>
+
+        <a class="insta-btn" href="https://www.instagram.com/bescom_exercito/" target="_blank">
+
+            <svg class="insta-icon" viewBox="0 0 24 24">
+                <path d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2zm0 2A3.76 3.76 0 0 0 4 7.75v8.5A3.76 3.76 0 0 0 7.75 20h8.5A3.76 3.76 0 0 0 20 16.25v-8.5A3.76 3.76 0 0 0 16.25 4h-8.5z"/>
+                <path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+                <circle cx="17.5" cy="6.5" r="1.2"/>
+            </svg>
+
+            Instagram do BESCOM
+        </a>
+    </div>
+
+</div>
+
+<footer>
+    Site criado para estudo - BESCOM Vila Militar RJ
+</footer>
+
+</body>
+</html>
